@@ -6,6 +6,7 @@ Render a vulkan triangle in ~380 lines of [code](https://github.com/fknfilewalke
 
 ### Highlights
 * Vulkan hpp headers included as a c++ module (c++20 required)
+* Standard library included as a module via `import std;` (CMake >= 4.5 and a Ninja generator required)
 * Vulkan SDK not required (with the exception of MacOS)
 * Dynamic rendering (`VK_KHR_dynamic_rendering`)
 * Shader objects (`VK_EXT_shader_object`)
@@ -31,5 +32,5 @@ Use CMake for project configuration. The included `make.bat` script can be used 
     * (VS) installing [ReSharper](https://de.wikipedia.org/wiki/ReSharper)
     * (VSC) using [clangd](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd) with the argument `--experimental-modules-support`
     * switching the module import to `#include <vulkan/vulkan_raii.hpp>`
-* Linux with Clang works (LLVM version >= 18.0.0 + Ninja build version >= 1.11)
+* Linux with Clang works (LLVM version >= 19.1 + Ninja build version >= 1.11)
 * On MacOS use the latest version of LLVM/Clang from brew
