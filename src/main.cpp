@@ -363,6 +363,9 @@ int main(int /*argc*/, char** /*argv*/)
         swapchain.submitImage(device->queue[queueFamilyIndex.value()][0], vk::PipelineStageFlagBits::eColorAttachmentOutput);
     }
     device->waitIdle();
+    swapchain.views.clear();
+    swapchain.swapchain.clear();
+    surface.clear();
     SDL_DestroyWindow(window);
     SDL_Quit();
     return 0;
